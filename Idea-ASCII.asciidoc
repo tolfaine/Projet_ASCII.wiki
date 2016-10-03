@@ -12,13 +12,22 @@ Spaceship :
 Enemies :
   
   /V\
- / O \
+ / O \       // Enemy turret
 |_WWW_|
  /   \
 
 Objects
        
    */\*
- *<|UP|>*
+ *<|UP|>*    // Bonus
    *\/*
      
+Background
+
+   +             +       +        °         +         °        +
+            +                            °
+      +          +        °          +               °          +  
+°                                 °              +           +  
+ +        °          +       °            +            +          
+        +                         +                         °  
+ °          +          °               +  
